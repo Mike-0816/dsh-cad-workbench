@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# SolidWorks lock / temporary files
+~$*
+*.sldprt.lock
