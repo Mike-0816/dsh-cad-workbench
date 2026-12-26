@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CAD workbench">
+  <rect width="64" height="64" rx="14" fill="#0f2a47"/>
+  <g fill="none" stroke="#8fd0ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M13 25l19-11 19 11v16L32 53 13 41z"/>
+    <path d="M13 25l19 11 19-11M32 36v17"/>
+    <ellipse cx="32" cy="30" rx="6.5" ry="3.6" fill="#0f2a47" stroke="#ffb454"/>
+  </g>
+  <circle cx="32" cy="19" r="2.4" fill="#ffb454"/>
+</svg>

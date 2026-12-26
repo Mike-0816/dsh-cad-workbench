@@ -1,0 +1,43 @@
+{
+  "name": "dsh-cad-workbench",
+  "version": "0.1.0",
+  "description": "CAD workbench for DeepSeek Harness agents: verify STL meshes, render orthographic previews, measure cross-sections, and hand files to SolidWorks on Windows. Distilled from a real 3D-printing modeling session.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cad",
+    "stl",
+    "3d-printing",
+    "solidworks",
+    "modeling"
+  ],
+  "engines": {
+    "node": ">=18",
+    "dsh": ">=0.2.1-rc.1"
+  },
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "docs",
+    "locale/*.json",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

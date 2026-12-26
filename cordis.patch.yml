@@ -1,0 +1,6 @@
+# Host-only bundle: registers the cad_* tools, the cad-workbench skill and one
+# short system-prompt guidance section. No client code, no configuration.
+- insert:
+    - id: dsh-cad-workbench
+      name: 'dsh-cad-workbench'
+      config: {}

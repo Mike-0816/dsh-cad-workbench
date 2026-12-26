@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "CAD 建模台",
+    "description": "用纯代码检查 STL 网格、渲染正交预览图、并在 SolidWorks 中打开模型——从一次真实 3D 打印建模会话提炼的参数化流程。",
+    "detail": "docs/DETAIL.md"
+  }
+}

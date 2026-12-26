@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "CAD workbench",
+    "description": "Verify STL meshes numerically, render orthographic previews, and hand models to SolidWorks — the parametric 3D-printing workflow distilled from a real session.",
+    "detail": "docs/DETAIL.md"
+  }
+}
