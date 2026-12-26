@@ -1,9 +1,18 @@
 {
   "name": "dsh-cad-workbench",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "CAD workbench for DeepSeek Harness agents: verify STL meshes, render orthographic previews, measure cross-sections, and hand files to SolidWorks on Windows. Distilled from a real 3D-printing modeling session.",
   "type": "module",
   "license": "MIT",
+  "author": "Mike-0816",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mike-0816/dsh-cad-workbench.git"
+  },
+  "homepage": "https://github.com/Mike-0816/dsh-cad-workbench#readme",
+  "bugs": {
+    "url": "https://github.com/Mike-0816/dsh-cad-workbench/issues"
+  },
   "keywords": [
     "dsh-plugin",
     "deepseek-harness",
@@ -18,6 +27,10 @@
     "dsh": ">=0.2.1-rc.1"
   },
   "main": "index.js",
+  "scripts": {
+    "test": "node test/smoke.mjs && node test/package.test.mjs",
+    "example": "node examples/make_sample_holder.mjs"
+  },
   "exports": {
     ".": "./index.js",
     "./locale/*.json": "./locale/*.json",
@@ -27,6 +40,8 @@
   },
   "files": [
     "index.js",
+    "guidance.js",
+    "skill.js",
     "lib",
     "docs",
     "locale/*.json",
